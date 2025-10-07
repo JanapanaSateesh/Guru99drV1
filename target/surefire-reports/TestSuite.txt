@@ -1,0 +1,17 @@
+-------------------------------------------------------------------------------
+Test set: TestSuite
+-------------------------------------------------------------------------------
+Tests run: 2, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 29.336 sec <<< FAILURE! - in TestSuite
+TC003_AddNewCustomer(com.guru99.testcases.NewCustomerTests)  Time elapsed: 9.13 sec  <<< FAILURE!
+org.openqa.selenium.ElementClickInterceptedException: 
+element click intercepted: Element <input type="submit" value="Submit" name="sub"> is not clickable at point (497, 86). Other element would receive the click: <div class="container-fluid" style="position: sticky;top: 0px;z-index: 100;background-color: #fff;">...</div>
+  (Session info: chrome=140.0.7339.82)
+Build info: version: '4.35.0', revision: '1c58e5028b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.20'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [c329d4a2d539edad2a079bef3bdfa43e, clickElement {id=f.AF14FBE2B54A60EA11761A9FC92AAF7B.d.0E121DBBDEBE2B9FBF9F905B1A03F8CE.e.45}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 140.0.7339.82, chrome: {chromedriverVersion: 140.0.7339.207 (17230b545fd..., userDataDir: C:\Users\Satee\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52182}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:52182/devtoo..., se:cdpVersion: 140.0.7339.82, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (c329d4a2d539edad2a079bef3bdfa43e)] -> name: sub]
+Session ID: c329d4a2d539edad2a079bef3bdfa43e
+	at com.guru99.testcases.NewCustomerTests.TC003_AddNewCustomer(NewCustomerTests.java:34)
+
